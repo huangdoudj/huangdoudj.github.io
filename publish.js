@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'mcdkghtu.cc',
 	'mtgmgdcw.cc',
 	'xnghjjvj.cc',
-	'sijemjya.cc',
 ];                                                                                                                  
 
 var JumpPage="https://huangtaob.com";
