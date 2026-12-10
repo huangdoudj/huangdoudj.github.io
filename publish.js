@@ -42,7 +42,7 @@ var urls=[
 	'xnghjjvj.cc',
 ];                                                                                                                  
 
-var JumpPage="https://huangtaob.com";
+var JumpPage="https://huangtaoc.com";
 
 var newestUrls = [];
 
